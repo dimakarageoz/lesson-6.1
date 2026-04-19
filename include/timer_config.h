@@ -1,0 +1,21 @@
+#ifndef TIMER_CONFIG_H
+#define TIMER_CONFIG_H
+
+// Timer periods in milliseconds
+#ifndef TIMER_PERIOD_PIN9_MS
+#define TIMER_PERIOD_PIN9_MS   500
+#endif
+
+#ifndef TIMER_PERIOD_PIN10_MS
+#define TIMER_PERIOD_PIN10_MS 1000
+#endif
+
+#ifndef TIMER_PERIOD_PIN11_MS
+#define TIMER_PERIOD_PIN11_MS 1500
+#endif
+
+#ifndef TIMER_PERIODS_MS
+#define TIMER_PERIODS_MS {TIMER_PERIOD_PIN9_MS, TIMER_PERIOD_PIN10_MS, TIMER_PERIOD_PIN11_MS}
+#endif
+
+#endif // TIMER_CONFIG_H
